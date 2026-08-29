@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "ConcreteCalc Pro",
+    "slug": "concretecalcpro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tenx.concretecalcpro",
+      "buildNumber": "6",
+      "infoPlist": {
+        "CFBundleDisplayName": "ConcreteCalc Pro",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "plugins": [],
+    "scheme": "com.tenx.concretecalcpro",
+    "extra": {
+      "eas": {
+        "projectId": "925810d8-e940-4455-851d-6937806231c5"
+      }
+    }
+  }
+}
